@@ -11,6 +11,8 @@ var window_width = window_get_width();
 var window_height = window_get_height();
 
 gpu_set_blendenable(false);
+var _texrep = gpu_get_texrepeat();
+gpu_set_texrepeat(false);
 
 var surf = application_surface;
 
@@ -41,4 +43,5 @@ else {
     draw_surface(surf,0,0);
 }
 
+gpu_set_texrepeat(_texrep);
 gpu_set_blendenable(true);
