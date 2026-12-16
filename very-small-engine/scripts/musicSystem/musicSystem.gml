@@ -151,5 +151,11 @@ function __music_reset() {
 function __master_sounds() {
 	var vol = gameSettings("sound_volume");
 	
-	audio_group_set_gain(audiogroup_default, vol, 0);
+	var list = audio_group_get_assets(audiogroup_default);
+	for (var i = 0, n = array_length(list); i < n; i++) {
+		var next = list[i];
+		if (audio_get_type(next) > -1) {
+			audio_sound_gain(next, vol, 0);
+		}
+	}
 }

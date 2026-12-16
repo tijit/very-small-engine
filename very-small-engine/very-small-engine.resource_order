@@ -98,6 +98,7 @@
     {"name":"rMenuSaves","order":1,"path":"rooms/rMenuSaves/rMenuSaves.yy",},
     {"name":"rMenuSettings","order":4,"path":"rooms/rMenuSettings/rMenuSettings.yy",},
     {"name":"rTemplate","order":2,"path":"rooms/rTemplate/rTemplate.yy",},
+    {"name":"arrayScripts","order":11,"path":"scripts/arrayScripts/arrayScripts.yy",},
     {"name":"buttonTemplates","order":1,"path":"scripts/buttonTemplates/buttonTemplates.yy",},
     {"name":"cameraScripts","order":10,"path":"scripts/cameraScripts/cameraScripts.yy",},
     {"name":"cameraSystem","order":5,"path":"scripts/cameraSystem/cameraSystem.yy",},

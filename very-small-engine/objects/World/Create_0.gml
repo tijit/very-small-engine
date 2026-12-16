@@ -1,8 +1,10 @@
+var destroyList = [ ];
 with (all) {
 	if (id != other.id) {
-		instance_destroy();
+		array_push(destroyList, id);
 	}
 }
+instancesDestroy(destroyList);
 
 depth = -9999;
 u_texel = shader_get_uniform(shPxUpscale, "u_texel");

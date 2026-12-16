@@ -137,6 +137,7 @@
     {"id":{"name":"rMenuSettings","path":"rooms/rMenuSettings/rMenuSettings.yy",},},
     {"id":{"name":"rSplash","path":"rooms/rSplash/rSplash.yy",},},
     {"id":{"name":"rTemplate","path":"rooms/rTemplate/rTemplate.yy",},},
+    {"id":{"name":"arrayScripts","path":"scripts/arrayScripts/arrayScripts.yy",},},
     {"id":{"name":"buttonTemplates","path":"scripts/buttonTemplates/buttonTemplates.yy",},},
     {"id":{"name":"cameraScripts","path":"scripts/cameraScripts/cameraScripts.yy",},},
     {"id":{"name":"cameraSystem","path":"scripts/cameraSystem/cameraSystem.yy",},},

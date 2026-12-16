@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"arrayScripts",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"arrayScripts",
+  "parent":{
+    "name":"scripts",
+    "path":"folders/code/scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
