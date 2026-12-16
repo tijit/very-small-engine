@@ -29,7 +29,7 @@ updateTooltip = function() {
 			"shift",
 			"del",
 			"esc",
-			"back",
+			"Z",
 		];
 	}
 	else {
